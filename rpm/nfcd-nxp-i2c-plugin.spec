@@ -1,7 +1,7 @@
 Name:       nfcd-nxp-i2c-plugin
 Summary:    NCI over I2C for NXP NFC controllers, nfcd plugin for native ports
 Version:    0.1
-Release:    5
+Release:    6
 License:    BSD
 URL:        https://github.com/moWerk
 Source0:    %{name}-%{version}.tar.gz
